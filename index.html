@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Happy 18th Birthday Vaishnavi!</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Pacifico&family=Poppins:wght@300;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="SIS5.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="heart-bg" id="heart-bg"></div>
+
+    <div id="scene-1" class="scene">
+        <p class="script-font" style="font-size: 1.5rem;">Crafting your special moment...</p>
+        <div id="countdown-number">3</div>
+    </div>
+
+    <div id="scene-2" class="scene hidden">
+        <img src="intro.gif" class="mascot" alt="Cute Panda">
+        <h1>A Star was born today!</h1>
+        <h2 class="script-font" style="color: var(--pink); font-size: 2.5rem; margin: 10px 0;">Vaishnavi</h2>
+        <p style="font-size: 1.2rem;">Turning <span
+                style="color:var(--pink); font-weight:bold; font-size:1.5rem;">18</span></p>
+        <p style="margin: 10px 0; opacity: 0.8;">A little surprise awaits...</p>
+        <button class="btn" onclick="startExperience()">Start the Surprise 🎁</button>
+    </div>
+
+    <div id="scene-cake" class="scene hidden">
+        <div class="banners" id="banners">
+            <div class="banner-img">🎉</div>
+            <div class="banner-img">🎊</div>
+        </div>
+
+        <div class="cake-container">
+            <div class="birthday-text" id="bday-text-left" style="left: -10%; top: 50%;">Happy</div>
+            <div class="birthday-text" id="bday-text-right" style="right: -10%; top: 50%;">18th!</div>
+
+            <div class="cake-base">
+                <div class="frosting"></div>
+                <div class="candle">
+                    <div class="flame" id="flame"></div>
+                </div>
+                <div class="layer"></div>
+                <div class="layer"></div>
+                <div class="layer"></div>
+            </div>
+        </div>
+
+        <button id="btn-decorate" class="btn" onclick="decorateCake()">Decorate ✨</button>
+        <button id="btn-light" class="btn hidden" onclick="lightCandle()">Light Candle 🔥</button>
+        <button id="btn-balloons" class="btn hidden" onclick="goToBalloons()">Pop Balloons ➡️</button>
+    </div>
+
+    <div id="scene-balloons" class="scene hidden">
+        <h2>Pop all 4 balloons!</h2>
+        <div class="balloon-grid">
+            <div style="position: relative;">
+                <div class="pop-word" id="word-1">You</div>
+                <div class="balloon" style="background: #ff6b81;" onclick="popBalloon(this, 1)"></div>
+            </div>
+            <div style="position: relative;">
+                <div class="pop-word" id="word-2">Are</div>
+                <div class="balloon" style="background: #f1c40f;" onclick="popBalloon(this, 2)"></div>
+            </div>
+            <div style="position: relative;">
+                <div class="pop-word" id="word-3">Our</div>
+                <div class="balloon" style="background: #2ecc71;" onclick="popBalloon(this, 3)"></div>
+            </div>
+            <div style="position: relative;">
+                <div class="pop-word" id="word-4">Princess</div>
+                <div class="balloon" style="background: #74b9ff;" onclick="popBalloon(this, 4)"></div>
+            </div>
+        </div>
+        <button id="btn-cards" class="btn hidden" onclick="goToCards()">Next ➡️</button>
+    </div>
+
+    <div id="scene-cards" class="scene hidden">
+        <h2 class="script-font">Sweet Memories</h2>
+        <p>(Tap stack to view next)</p>
+
+        <div class="card-stack" onclick="cycleCards()">
+            <div class="photo-card" style="z-index: 3; transform: rotate(-2deg);">
+                <img src="SIS1.png" alt="Memory 1">
+                <p>Smile Queen</p>
+            </div>
+            <div class="photo-card" style="z-index: 2; transform: rotate(3deg);">
+                <img src="SIS2.png" alt="Memory 2">
+                <p>Crazy Times</p>
+            </div>
+            <div class="photo-card" style="z-index: 1; transform: rotate(-1deg);">
+                <img src="SIS3.png" alt="Memory 3">
+                <p>Adventures</p>
+            </div>
+        </div>
+
+        <button class="btn" onclick="goToLetter()">Open My Message 💌</button>
+    </div>
+
+    <div id="scene-letter" class="scene hidden">
+        <h2 style="margin-bottom: 15px;">To The Birthday Girl</h2>
+        <div class="letter-container">
+            <p><strong>Happy 18th Birthday, Vaishnavi!</strong></p>
+            <br>
+            <p> கருவறை வேறு என்றாலும்.. என் கண்ணீரைத் துடைக்கும் முதல் விரல் நீயடி! 🥺.</p>
+            <br>
+            <p>ரத்த பந்தம் இல்லாமலே.. என் ரத்த நாளத்தில் கலந்த உயிர் நீயடி! ❤️✨</p>
+            <br>
+            <p>உலகமே என்னை எதிர்த்தாலும்.. என் நிழலாய் நம்பி நிற்கும் தேவதை நீயடி! 🧚‍♀️</p>
+            <br>
+            <P>தாய் மடி தேடவில்லை.. உன் அன்பெனும் தொட்டிலில் நான் விழுந்ததால்! 🛡️</P>
+            <br>
+            <p>ஏழு ஜென்மம் தாண்டியும்.. இந்த அண்ணனுக்காகவே நீ பிறப்பாயடி! 🌍🫂
+                <br>
+            </p>
+            <p>Lots of trust and love you sister,<br>(ANNA)</p>
+        </div>
+        <button class="btn" onclick="goToGift()">Next ➡️</button>
+    </div>
+
+    <div id="scene-gift" class="scene hidden">
+        <h2 id="gift-title">One Last Thing...</h2>
+        <p id="gift-sub">Tap the gift box</p>
+        <div id="gift-box" class="gift-box" onclick="openGift()">🎁</div>
+
+        <div id="final-reveal" class="hidden fade-in">
+            <img src="surprise1.gif" style="width:150px;" alt="Love Cat">
+            <p class="final-msg script-font" style="color: var(--pink); margin-top: 20px;">Lots of Love for you ♥</p>
+            <p>Once again, Happy Birthday Vaishnavi!</p>
+            <button class="btn" onclick="location.reload()">Replay 🔄</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
